@@ -1,0 +1,12 @@
+﻿
+CREATE TABLE [dbo].[Works] (
+    [Id] INT IDENTITY(1,1) NOT NULL, 
+    [Title] NVARCHAR(255) NOT NULL, 
+    [Type] NVARCHAR(50) NOT NULL, 
+    [Url] NVARCHAR(MAX) NOT NULL, 
+    [Uploader] NVARCHAR(100) NOT NULL, 
+    [ViewCount] INT DEFAULT 0 NOT NULL, 
+    [LikeCount] INT DEFAULT 0 NOT NULL, 
+    [SubmitTime] DATETIME NOT NULL, 
+    CONSTRAINT [PK_dbo.Works] PRIMARY KEY CLUSTERED ([Id] ASC) 
+);

@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - RankMyWork</title>
+    <link href="~/Content/external.css" rel="stylesheet" />
+
+
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">RankMyWork</div>
+        <div class="nav-links">
+            @Html.ActionLink("Home", "Index", "Home")
+            @Html.ActionLink("Ranking chart", "Ranking", "Home")
+            @Html.ActionLink("About sumbit", "Submit", "Home")
+
+            <a href="mailto:3120796868@qq.com">Contect us</a>
+        </div>
+    </nav>
+
+
+    <div class="main-container">
+        @RenderBody()
+    </div>
+
+
+    <footer class="footer">
+        <p>© 2025 RankMyWork | Rank my work | <a href="mailto:3120796868@qq.com">If you want to submit works</a></p>
+        <a href="https://validator.w3.org/check?uri=referer" target="_blank" style="display: block; text-align: center; margin: 1px 0;">HTML5 Validator</a>
+        <a href="https://jigsaw.w3.org/css-validator/check/referer" target="_blank" style="display: block; text-align: center; margin: 1px 0;">CSS Validator</a>
+    </footer>
+
+
+    <script src="~/Scripts/jquery-3.7.1.min.js"></script>
+    <script src="~/Scripts/controller.js"></script>
+    
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

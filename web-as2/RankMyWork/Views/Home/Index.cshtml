@@ -1,0 +1,25 @@
+﻿@{
+    ViewBag.Title = "Homepage - RankMyWork";
+}
+
+
+<div class="search-container">
+    <input type="text" id="search-input" placeholder="Search works...">
+    <button id="search-btn">Search</button>
+</div>
+
+
+<section class="hot-ranking">
+    <h2>Popular Posts Top6</h2>
+    <div class="work-grid" id="hot-works-container"></div>
+</section>
+
+@section Scripts {
+    <script>
+
+        $(document).ready(function () {
+
+            initHomePage();
+        });
+    </script>
+}
